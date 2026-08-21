@@ -1,0 +1,21 @@
+# Never commit secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# NOTE: udaibhanu.ipynb and "UI SS_1.png" are the deliverables and are
+# intentionally committed. Do NOT add them here.
